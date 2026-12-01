@@ -1,5 +1,10 @@
 import os
 
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 from pitch import PITCH as LINE, validate
 
 if not validate(LINE):
