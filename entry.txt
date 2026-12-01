@@ -1,0 +1,1 @@
+I switched to Solana because I got tired of my own payments taking longer than my builds — under a cent a move, and my rent clears before my test suite does.
